@@ -142,3 +142,8 @@ footer {
   padding: 20px;
   color: #666;
 }
+
+.participants-list { list-style: none; padding-left: 0; }
+.unregister-btn { cursor: pointer; background: none; border: none; }
+
+
